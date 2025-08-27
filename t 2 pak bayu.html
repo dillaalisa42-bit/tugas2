@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+</head>
+<body>
+    <h2>Form Pendaftaran</h2>
+    <form action="#" method="post">
+        <!-- Nama -->
+        <label for="nama">Nama:</label><br>
+        <input type="text" id="nama" name="nama" value="Dilla Alisa"><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" value="dillaalisa42@gmail.com"><br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" value="12345678"><br><br>
+
+        <!-- Jenis Kelamin -->
+        <label>Jenis Kelamin:</label><br>
+        <input type="radio" id="laki" name="jk" value="Laki-laki">
+        <label for="laki">Laki-laki</label><br>
+        <input type="radio" id="perempuan" name="jk" value="Perempuan" checked>
+        <label for="perempuan">Perempuan</label><br><br>
+
+        <!-- Jurusan -->
+        <label for="jurusan">Jurusan:</label><br>
+        <select id="jurusan" name="jurusan">
+            <option value="MI" selected>Manajemen Informatika</option>
+            <option value="TI">Teknik Informatika</option>
+            <option value="SI">Sistem Informasi</option>
+        </select><br><br>
+
+        <!-- Alamat -->
+        <label for="alamat">Alamat:</label><br>
+        <textarea id="alamat" name="alamat" rows="3" cols="30">Kabupaten Musi Banyuasin</textarea><br><br>
+
+        <!-- Tombol Submit -->
+        <input type="submit" value="Daftar">
+    </form>
+</body>
+</html>
